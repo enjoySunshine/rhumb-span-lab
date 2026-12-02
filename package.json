@@ -1,0 +1,12 @@
+{
+  "name": "rhumb-span-lab",
+  "version": "7.5.1",
+  "description": "Rhumb span layout",
+  "license": "MIT",
+  "main": "index.js",
+  "scripts": {"test": "node --test"},
+  "dependencies": {
+    "@turf/helpers": "7.5.1",
+    "@turf/invariant": "7.5.1"
+  }
+}
